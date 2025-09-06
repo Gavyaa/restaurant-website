@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="/Image/logo.jpg">
+    <title>Restaurant Website</title>
+    <link rel="stylesheet" href="/CSS/Style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+</head>
+
+<body>
+    <!-- Header Section -->
+    <header>
+    <nav class="navbar">
+        <div class="navbar-brand">
+            <a href="#"><i class="fa-solid fa-utensils"></i> Hungry Hub</a>
+        </div>
+        <ul class="navbar-links">
+            <li><a href="#hero"><i class="fa-solid fa-house"></i> Home</a></li>
+            <li><a href="#menu"><i class="fa-solid fa-book-open"></i> Menu</a></li>
+            <li><a href="#hours"><i class="fa-solid fa-clock"></i> Opening Hours</a></li>
+            <li><a href="#reservation"><i class="fa-solid fa-calendar-check"></i> Reservation</a></li>
+            <li><a href="#location"><i class="fa-solid fa-map-marker-alt"></i> Location</a></li>
+        </ul>
+    </nav>
+</header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="home-section" id="hero" style="background: url('/Image/img1.webp') no-repeat center center/cover; height: 100vh; color: white; display: flex; align-items: center; justify-content: center; text-align: center;">
+            <div>
+                <h1>Welcome to Hungry Hub</h1>
+                <p>A stylish place to enjoy delicious food and great ambiance.</p>
+                <button class="btn-1">Book a Table</button>
+            </div>
+        </section>
+
+        <!-- Menu Section -->
+       <section class="menu-section" id="menu">
+    <h2>Our Menu</h2>
+    <div class="menu-row">
+        <div class="menu-card">
+            <img src="/Image/menu1.jpg" alt="Pasta">
+            <h3>Italian Pasta</h3>
+            <p>Delicious creamy pasta with fresh herbs.</p>
+            <span>₹350</span>
+        </div>
+        <div class="menu-card">
+            <img src="/Image/menu2.jpg" alt="Burger">
+            <h3>Cheese Burger</h3>
+            <p>Juicy burger with melted cheese and fries.</p>
+            <span>₹250</span>
+        </div>
+        <div class="menu-card">
+            <img src="/Image/menu3.jpg" alt="Pizza">
+            <h3>Classic Pizza</h3>
+            <p>Stone-baked pizza with fresh toppings.</p>
+            <span>₹400</span>
+        </div>
+        <div class="menu-card">
+            <img src="/Image/menu4.jpg" alt="Salad">
+            <h3>Green Salad</h3>
+            <p>Fresh garden veggies with tangy dressing.</p>
+            <span>₹180</span>
+        </div>
+        <div class="menu-card">
+            <img src="/Image/menu5.webp" alt="Sandwich">
+            <h3>Grilled Sandwich</h3>
+            <p>Loaded with cheese and veggies.</p>
+            <span>₹200</span>
+        </div>
+        <div class="menu-card">
+            <img src="/Image/menu6.webp" alt="Taco">
+            <h3>Mexican Tacos</h3>
+            <p>Spicy beef tacos with salsa and cheese.</p>
+            <span>₹280</span>
+        </div>
+         <div class="menu-card">
+            <img src="/Image/menu7.jpg" alt="Noodles">
+            <h3>Chinese Noodles</h3>
+            <p>Stir-fried noodles with spicy soy flavor.</p>
+            <span>₹220</span>
+        </div>
+        <div class="menu-card">
+            <img src="/Image/menu8.jpg" alt="Soup">
+            <h3>Hot Soup</h3>
+            <p>Warm, comforting bowl of classic soup.</p>
+            <span>₹150</span>
+        </div>
+          <div class="menu-card">
+            <img src="/Image/menu9.jpg" alt="Ice Cream">
+            <h3>Ice Cream Sundae</h3>
+            <p>Creamy scoops topped with nuts & syrup.</p>
+            <span>₹120</span>
+        </div>
+        <div class="menu-card">
+            <img src="/Image/menu10.jpg" alt="Cake">
+            <h3>Chocolate Cake</h3>
+            <p>Moist chocolate cake with rich ganache.</p>
+            <span>₹220</span>
+        </div>
+        <div class="menu-card">
+            <img src="/Image/menu11.jpg" alt="Momos">
+            <h3>Steamed Momos</h3>
+            <p>Soft dumplings served with spicy chutney.</p>
+            <span>₹120</span>
+        </div>
+        <div class="menu-card">
+            <img src="/Image/menu12.jpg" alt="Milkshake">
+            <h3>Strawberry Shake</h3>
+            <p>Refreshing shake with real strawberries.</p>
+            <span>₹130</span>
+        </div>
+    </div>
+</section>
+
+
+        <!-- Opening Hours -->
+        <section class="hours-section" id="hours">
+            <h2>Opening Hours</h2>
+            <ul>
+                <li>Monday - Friday: 10:00 AM - 10:00 PM</li>
+                <li>Saturday: 12:00 PM - 11:00 PM</li>
+                <li>Sunday: Closed</li>
+            </ul>
+        </section>
+
+        <!-- Reservation Section -->
+        <section class="reservation-section" id="reservation">
+            <h2>Book a Table</h2>
+            <form>
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <input type="date" required>
+                <input type="time" required>
+                <input type="number" placeholder="Number of Guests" required>
+                <button type="submit">Reserve Now</button>
+            </form>
+        </section>
+
+        <!-- Location Section -->
+        <section class="location-section" id="location">
+            <h2>Find Us</h2>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d241317.1161007029!2d72.74109925549738!3d19.08219783918238!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7b63f4c8aebf7%3A0xa1a1d0e2d!2sMumbai!5e0!3m2!1sen!2sin!4v1672565567894!5m2!1sen!2sin"
+                width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </section>
+    </main>
+
+    <!-- Footer Section -->
+<footer class="footer">
+    <div class="footer-container">
+        <!-- About Section -->
+        <div class="footer-about">
+            <h3>About Us</h3>
+            <p>
+                Hungry Hub is your go-to destination for delicious meals, 
+                cozy ambiance, and memorable dining experiences. 
+                Eat, relax, and enjoy!
+            </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-links">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#reservation">Reservation</a></li>
+                <li><a href="#location">Location</a></li>
+            </ul>
+        </div>
+
+        <!-- Social Media -->
+        <div class="footer-social">
+            <h3>Follow Us</h3>
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2025 Hungry Hub. All rights reserved.</p>
+    </div>
+</footer>
+
+</body>
+
+</html>

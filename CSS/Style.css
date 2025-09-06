@@ -1,0 +1,321 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:wght@100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Noto Sans", sans-serif;
+}
+
+/*  NAVBAR  */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(212, 242, 242);
+    padding: 20px 100px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+.navbar .navbar-brand a {
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 25px;
+    color: brown;
+    font-weight: bold;
+}
+.navbar .navbar-links {
+    display: flex;
+    gap: 40px;
+    list-style: none;
+}
+.navbar .navbar-links li a {
+    text-decoration: none;
+    font-size: 18px;
+    color: orangered;
+    transition: 0.3s;
+}
+.navbar .navbar-links li a:hover {
+    color: orange;
+    text-decoration: underline;
+}
+
+/* HERO */
+.home-section {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background: url('Images/restaurant-bg.jpg') no-repeat center center/cover;
+    color: white;
+    padding: 20px;
+}
+.home-section h1 {
+    color: black;
+    font-size: 80px;
+    margin-bottom: 20px;
+}
+.home-section p {
+    color: black;
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+.btn-1 {
+    border: none;
+    padding: 15px 40px;
+    font-size: 20px;
+    border-radius: 30px;
+    cursor: pointer;
+    background-color: green;
+    color: white;
+    transition: 0.3s;
+}
+.btn-1:hover {
+    background-color: brown;
+}
+
+/* MENU  */
+.menu-section {
+    text-align: center;
+    padding: 50px 20px;
+    background: #fff;
+}
+
+.menu-section h2 {
+    font-size: 2rem;
+    margin-bottom: 30px;
+    color: #d35400; 
+}
+
+.menu-row {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 20px;
+    justify-content: center;
+}
+
+.menu-card {
+    background: #fafafa;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.menu-card:hover {
+    transform: translateY(-5px);
+}
+
+.menu-card img {
+    width: 100%;
+    height: 180px;
+    border-radius: 10px;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+.menu-card h3 {
+    font-size: 1.3rem;
+    color: #333;
+    margin: 10px 0;
+}
+
+.menu-card p {
+    font-size: 0.95rem;
+    color: #555;
+    margin-bottom: 10px;
+}
+
+.menu-card span {
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: #27ae60;
+}
+
+/* HOURS */
+.hours-section {
+    background-image: url("/Image/timing.jpg"); 
+    background-size: cover;
+    background-position: center;
+    color: #fff; 
+    text-align: center;
+    padding: 290px 40px;
+    border-radius: 12px;
+    margin-bottom: 50px; 
+}
+
+
+.hours-section h2 {
+    font-size: 5rem;
+    margin-bottom: 20px;
+    color: #ffcc00; 
+}
+
+.hours-section ul {
+    list-style: none;
+    padding: 0;
+    font-size: 1.8rem;
+    line-height: 3rem;
+}
+
+
+/* RESERVATION */
+.reservation-section {
+    background: url("/Image/table.avif") no-repeat center center/cover;
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+    border-radius: 12px;
+    position: relative;
+}
+
+.reservation-section::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(0, 0, 0, 0.5); 
+    border-radius: 12px;
+    z-index: 0;
+}
+
+.reservation-section h2 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    position: relative;
+    z-index: 1;
+    color: #ffcc00; 
+}
+
+.reservation-section form {
+    display: flex;
+    flex-direction: column;
+    max-width: 400px;
+    margin: auto;
+    position: relative;
+    z-index: 1;
+    background: rgba(255, 255, 255, 0.15); 
+    padding: 30px;
+    border-radius: 10px;
+    backdrop-filter: blur(8px); 
+}
+
+.reservation-section input,
+.reservation-section button {
+    margin: 10px 0;
+    padding: 12px;
+    font-size: 1rem;
+    border: none;
+    border-radius: 5px;
+    width: 100%;
+}
+
+.reservation-section input {
+    background: rgba(255, 255, 255, 0.9);
+    color: #333;
+}
+
+.reservation-section input::placeholder {
+    color: #555;
+}
+
+.reservation-section button {
+    background-color: #ff6347; 
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.reservation-section button:hover {
+    background-color: #e5533c;
+}
+
+
+
+/* LOCATION  */
+.location-section {
+    min-height: 100vh;
+    padding: 80px 100px;
+    background: white;
+    text-align: center;
+}
+.location-section h2 {
+    font-size: 40px;
+    margin-bottom: 30px;
+    color: brown;
+}
+.location-section iframe {
+    width: 100%;
+    height: 450px;
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+}
+
+/*  FOOTER */
+.footer {
+    background-color: #2c3e50;
+    color: #fff;
+    padding: 40px 20px 20px;
+    text-align: left;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.footer h3 {
+    margin-bottom: 15px;
+    font-size: 1.2rem;
+    color: whitesmoke; 
+}
+
+.footer p {
+    max-width: 300px;
+    line-height: 1.6;
+}
+
+.footer-links ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links ul li {
+    margin: 8px 0;
+}
+
+.footer-links ul li a {
+    color: #fff;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-links ul li a:hover {
+    color: #ff6347;
+}
+
+.footer-social a {
+    margin: 0 8px;
+    color: #fff;
+    font-size: 1.4rem;
+    transition: 0.3s;
+}
+
+.footer-social a:hover {
+    color: #ff6347;
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 0.9rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    padding-top: 10px;
+}
